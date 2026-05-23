@@ -503,3 +503,17 @@
   | **Liveness probe** | K8s/GKE | kubelet decide se reinicia container |
   | **Readiness probe** | K8s/GKE | Service decide se inclui pod no endpoint |
 - **Mnemônico:** "**Uptime = quem te acorda. Health = quem o LB consulta.** Liveness/Readiness moram no cluster."
+
+
+---
+
+### [4.6 — Logging/Monitoring] Quiz Logging Q2 (2026-05-22): comparar utilização de VMs prod/dev/test
+- **Errei porque:** marquei **C** (exportar pra Cloud Storage + Cloud Run functions pra gerar relatório com base em tags). Caí no apelo de "tag/label" mas escolhi o caminho que reconstrói algo que o Monitoring já faz nativo.
+- **Correto:** **D** — adicionar label `estado` com valores `dev`/`test`/`prod` nas VMs e **agrupar por essa label no gráfico de Cloud Monitoring**.
+- **Por que D é certo:** Cloud Monitoring tem **`group by label`** nativo. Você aplica label nos recursos → o Monitoring agrupa as séries temporais por valor da label automaticamente → comparação direta entre ambientes em UM gráfico, **sem código**.
+- **Por que as outras estão erradas:**
+  - **A (prefixo no name `dev-`/`test-`/`prod-`):** anti-padrão. `name` não tem agrupamento nativo — viraria regex frágil. Renomear VM = quebrar relatório.
+  - **B (projetos separados + Dataflow agregando):** overengineering. Dataflow é pra streaming/transformação complexa; pra comparar 3 ambientes é canhão pra mosca. Separar em projetos é decisão arquitetural cara só pra esse use case.
+  - **C (Cloud Storage + Cloud Run functions):** reinventa a roda. Monitoring já faz agrupamento por label. Construir pipeline de export + função custom = código a manter, dashboards manuais, sem nada a mais.
+- **Padrão canônico GCP** (também aparece em [4.6-monitoring.md](modulos/04-operations/4.6-monitoring.md) no lab Monitoring Multiple Projects — labels `component=frontend` + `stage=dev`/`test` viraram Resource Groups). **Label é a chave universal de agrupamento.**
+- **Mnemônico:** "**Vai agrupar? Usa label. Sempre.** Name é identidade, label é categoria."
