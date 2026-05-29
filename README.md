@@ -1,11 +1,7 @@
 # Estudo — Associate Cloud Engineer Certification
 
 **Curso:** Google Cloud Skills Boost — ACE Learning Path
-**Workbook:** Preparing for Your ACE Journey (39 Diagnostic Questions cobrindo os 5 domínios da prova)
-**Início:** 2026-05-11
-**Deadline:** 2026-05-25 (feira de trabalho)
-**Créditos GCP:** ✅ disponíveis · **Skills Boost:** ✅ acesso
-**Prova oficial:** não será feita — objetivo é entender de verdade pra conversar como engenheiro de cloud na feira
+
 
 ---
 
