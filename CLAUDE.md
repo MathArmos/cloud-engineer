@@ -1,8 +1,11 @@
-# cloud_engineer — workspace de estudo ACE
+# cloud_engineer — workspace de estudo ACE + cenários de deploy
 
-Este repositório é um **caderno de estudo** da certificação **Google Cloud Associate Cloud Engineer**. Não é código — é documentação organizada por domínio de exame, alimentada conforme o usuário avança no curso oficial do **Google Cloud Skills Boost** e no **ACE Workbook**.
+Este repositório tem **dois escopos**:
 
-**Deadline:** 2026-05-25 (feira de trabalho). O objetivo do usuário é **entender em profundidade para conversar como engenheiro de cloud**, não tirar nota máxima na prova oficial.
+1. **Caderno de estudo** da certificação **Google Cloud Associate Cloud Engineer** — documentação organizada por domínio de exame em `modulos/`, alimentada conforme o usuário avança no **Google Cloud Skills Boost** e no **ACE Workbook**.
+2. **Cenários de deploy aplicados** (`cenarios/`) — onde o conhecimento ACE é destilado em decisões de arquitetura para sistemas reais do usuário. Inclui o deploy de produção dos produtos da **Virtual Portaria Remota** (`backend-portaria` + `frontend-portaria`) na GCP — ver [cenarios/deploy-portaria/](cenarios/deploy-portaria/README.md). Esses cenários **podem gerar artefatos executáveis** (Dockerfiles, `cloudbuild.yaml`), mas estes ficam **dentro de cada repo de produto**, não aqui — `cloud_engineer` guarda só a pesquisa, decisões e runbooks.
+
+**Deadline original do estudo:** 2026-05-25 (feira de trabalho). O objetivo do usuário é **entender em profundidade para conversar como engenheiro de cloud** — e, agora, **usar esse conhecimento para colocar os próprios produtos em produção**.
 
 ---
 

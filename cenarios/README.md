@@ -19,3 +19,4 @@ Esta pasta é **separada de `modulos/`** de propósito.
 ## Arquivos
 
 - [agent-whatsapp-regras-rigorosas.md](agent-whatsapp-regras-rigorosas.md) — arquitetura de storage/database para um agent WhatsApp que segue regras de negócio rigorosas (mapeia system prompts, knowledge base, histórico, mídia, cache e traces para serviços GCP)
+- [deploy-portaria/](deploy-portaria/README.md) — pesquisa e decisões para colocar os dois produtos da Virtual Portaria Remota (Guardian Agent + painel web) em produção na GCP via Cloud Run; insumo do PRD de deploy
