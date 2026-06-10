@@ -34,8 +34,11 @@ cloud_engineer/
     03-deploy/               # implementar GCE/GKE/Cloud Run/dados/network/IaC
     04-operations/           # gestão dos recursos + monitoring/logging
     05-access-security/      # IAM aprofundado, service accounts
+  gemini-enterprise-agent-ready/  # trilha paralela (não-ACE): agentes no ecossistema Google — 4 paths
   .claude/skills/estudar-ace/SKILL.md
 ```
+
+> **Nota:** [`gemini-enterprise-agent-ready/`](gemini-enterprise-agent-ready/) é um caderno **paralelo** ao estudo ACE — cobre a série "Gemini Enterprise Agent Ready" (Intro/Ecosystem → Scale → ADK → Deploy), documentada conforme o usuário avança.
 
 Cada pasta de seção tem um **README** com:
 - Lista de subseções (1.1, 1.2, etc.) com seus tópicos
