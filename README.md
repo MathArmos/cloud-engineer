@@ -1,76 +1,59 @@
-# Estudo — Associate Cloud Engineer Certification
+# Cloud Engineer — Caderno de Estudo (Google Cloud ACE)
 
-**Curso:** Google Cloud Skills Boost — ACE Learning Path
+Acervo de estudo da certificação **Google Cloud Associate Cloud Engineer**, organizado pelos **5 domínios oficiais do exame**. O conteúdo foi construído de forma orgânica a partir do **Google Cloud Skills Boost** e do **ACE Workbook** — cada conceito documentado como **o quê + por quê + quando usar + armadilha de prova**, com o equivalente `gcloud` sempre que possível.
 
-
----
-
-## Como funciona
-
-Documentação orgânica organizada pelos **5 domínios oficiais do exame ACE**:
-
-1. Você cola conteúdo de aula → documento na subseção correta em [modulos/](modulos/)
-2. Você cola questão (workbook ou quiz Skills Boost) → te guio antes de revelar resposta; erros vão para [flashcards.md](flashcards.md)
-3. Você cola instruções de lab → explico cada passo + porquê, comandos viram parte da doc
-4. Para cada conceito: **o quê + por quê + quando usar + armadilha de prova**
-
-Use a skill `/estudar-ace` (ou cole o conteúdo direto) que eu cuido do resto.
+> **Status:** estudo concluído. Material mantido como **referência de consulta** sobre GCP (arquitetura, decisões de serviço, comandos). A prova oficial não foi realizada — o objetivo foi entender em profundidade para atuar como engenheiro de cloud.
 
 ---
 
-## Estrutura
+## Mapa do repositório
 
-```
-cloud_engineer/
-  README.md                  # este arquivo
-  flashcards.md              # erros de DQs para revisão antes da feira
-  modulos/
-    01-setup-environment/    # IAM, hierarquia, projetos, billing
-    02-planning/             # escolha de compute/storage/network
-    03-deploy/               # implementar GCE/GKE/Cloud Run/dados/network/IaC
-    04-operations/           # gestão dos recursos + monitoring/logging
-    05-access-security/      # IAM aprofundado, service accounts
-  .claude/skills/estudar-ace/SKILL.md
-```
-
-Cada pasta de seção tem um **README** com:
-- Lista de subseções (1.1, 1.2, etc.) com seus tópicos
-- Quais DQs do workbook caem em cada subseção
-- Onde os arquivos detalhados vão sendo criados conforme estudamos
+| Caminho | O que é |
+|---------|---------|
+| [`modulos/`](modulos/) | Notas por domínio do exame (núcleo do caderno) |
+| [`cenarios/`](cenarios/) | Teoria destilada em decisões de arquitetura para casos reais |
+| [`flashcards.md`](flashcards.md) | Erros de questões + pegadinhas, para revisão rápida |
+| [`_key-concepts-cross-cutting.md`](_key-concepts-cross-cutting.md) | Conceitos e armadilhas transversais (cheatsheet) |
+| [`CLAUDE.md`](CLAUDE.md) | Convenções de documentação do caderno |
+| [`.claude/skills/estudar-ace/`](.claude/skills/estudar-ace/) | Skill com o fluxo de documentação |
 
 ---
 
-## Seções da prova (5 domínios)
+## Domínios (núcleo do estudo)
 
-| # | Domínio | Subseções | Workbook DQs |
-|---|---------|-----------|--------------|
-| [1](modulos/01-setup-environment/README.md) | Setting up environment | 1.1 projects/IAM · 1.2 billing | 1-8 |
-| [2](modulos/02-planning/README.md) | Planning & configuring | 2.1 compute · 2.2 storage · 2.3 network | 1-9 |
-| [3](modulos/03-deploy/README.md) | Deploying & implementing | 3.1 GCE · 3.2 GKE · 3.3 Cloud Run · 3.4 data · 3.5 networking · 3.6 IaC | 1-10 |
-| [4](modulos/04-operations/README.md) | Ensuring operation | 4.1 GCE mgmt · 4.2 GKE mgmt · 4.3 CR mgmt · 4.4 storage · 4.5 net mgmt · 4.6 monitoring | 1-9 |
-| [5](modulos/05-access-security/README.md) | Access & security | 5.1 IAM mgmt · 5.2 service accounts | 1-5 |
+| # | Domínio | Subseções |
+|---|---------|-----------|
+| [1](modulos/01-setup-environment/README.md) | Setting up environment | 1.1 projects/IAM · 1.2 billing |
+| [2](modulos/02-planning/README.md) | Planning & configuring | 2.1 compute · 2.2 storage · 2.3 network |
+| [3](modulos/03-deploy/README.md) | Deploying & implementing | 3.1 GCE · 3.2 GKE · 3.3 Cloud Run · 3.4 data · 3.5 networking · 3.6 IaC |
+| [4](modulos/04-operations/README.md) | Ensuring operation | 4.1 GCE · 4.2 GKE · 4.3 Cloud Run · 4.4 storage · 4.5 networking · 4.6 monitoring/logging |
+| [5](modulos/05-access-security/README.md) | Access & security | 5.1 IAM roles · 5.2 service accounts |
 
-Total: **39 Diagnostic Questions** ao longo dos 5 domínios.
+Cada README de domínio lista suas subseções, os tópicos cobertos e os arquivos detalhados (`X.Y-nome.md`).
 
 ---
 
-## Grade do Skills Boost (cursos em paralelo)
+## Cenários práticos
 
-| # | Curso | Duração | Status |
-|---|-------|---------|--------|
-| 1 | A Tour of Google Cloud Hands-on Labs | 45min | ✅ |
-| 2 | Preparing for Your ACE Journey | — | ✅ |
-| 3 | Essential GCP Infrastructure: Foundation | 6h45 | ✅ |
-| 4 | Essential GCP Infrastructure: Core Services | 8h15 | ⬜ |
-| 5 | Select a GCP Database for Your Applications | 6h | ⬜ |
-| 6 | Elastic GCP Infrastructure: Scaling and Automation | 7h | ⬜ |
-| 7 | Getting Started with Google Kubernetes Engine | 5h45 | ⬜ |
-| 8 | Developing Applications with Cloud Run: Fundamentals | 8h | ⬜ |
-| 9 | Logging and Monitoring in Google Cloud | 8h30 | ⬜ |
-| 10 | Observability in Google Cloud | 6h30 | ⬜ |
-| 11 | Implementing Cloud Load Balancing for Compute Engine | 30min | ✅ |
-| 12 | Set Up an App Dev Environment on Google Cloud | 1h15 | ✅ |
-| 13 | Develop Your Google Cloud Network | 1h15 | ⬜ |
-| 14 | Build Infrastructure with Terraform on Google Cloud | 1h45 | ⬜ (opcional) |
+[`cenarios/`](cenarios/) mapeia conceitos GCP em arquiteturas defensáveis para sistemas reais (Portaria, agent WhatsApp), com escolha de serviço justificada e evolução por escala. Ver [`cenarios/README.md`](cenarios/README.md).
 
-**Legenda:** ⬜ pendente · 🟡 em andamento · ✅ concluído
+---
+
+## Convenções de documentação
+
+Resumo (detalhes em [`CLAUDE.md`](CLAUDE.md)):
+
+- **Idioma:** português brasileiro.
+- **Profundidade > concisão:** todo conceito cobre o quê / por quê / quando usar / armadilha de prova, com exemplo `gcloud`.
+- **Arquivos de tópico** seguem `modulos/0N-.../X.Y-nome.md` com seções `## Conceitos`, `## Questionários`, `## Labs`, `## Cenário real`, `## Armadilhas de prova`.
+
+---
+
+## Como manter
+
+Este README é um **índice**, não um cronograma — por isso envelhece pouco. Ao mexer no repositório:
+
+1. **Novo arquivo de tópico** → adicione-o ao README do módulo correspondente (lista "Arquivos documentados"), não aqui.
+2. **Nova pasta de topo** (irmã de `modulos/`/`cenarios/`) → adicione uma linha em **Mapa do repositório**.
+3. **Novo cenário** → entra em `cenarios/`, listado no `cenarios/README.md`.
+4. Mantenha este README sem datas, deadlines ou status de progresso — esse tipo de informação apodrece. Datas pertencem aos arquivos de tópico (ex.: "documentado em 2026-05-14").
