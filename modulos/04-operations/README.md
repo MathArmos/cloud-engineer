@@ -85,8 +85,9 @@
 
 ---
 
-### 4.6 — Monitoring and logging
+### 4.6 — Monitoring and logging ⚠️ PENDENTE
 **Workbook ACE — Diagnostic Questions:** 09
+**⚠️ Pendente:** curso *Observability in Google Cloud* (Skills Boost) — interrompido em *Non VM-resources* em 2026-06-06 por instabilidade do Google. Retomar e documentar o restante do curso.
 
 **Tópicos principais:**
 - **Cloud Monitoring — alerting policies:**
